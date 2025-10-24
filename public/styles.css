@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; }
+main { max-width: 720px; margin: auto; }
+form { display: flex; gap: .5rem; margin-bottom: 1rem; }
+ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
+li { display: flex; gap: .5rem; align-items: center; }
+.title.done { text-decoration: line-through; opacity: .6; }
+button { cursor: pointer; }
+footer { margin-top: 2rem; font-size: 0.9rem; opacity: 0.7; }

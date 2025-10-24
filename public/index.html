@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Checked — To-Do</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Checked — To-Do</h1>
+    <form id="newTask">
+      <input id="title" placeholder="Task title..." required />
+      <select id="priority">
+        <option value="high">High</option>
+        <option value="normal" selected>Normal</option>
+        <option value="low">Low</option>
+      </select>
+      <button>Add</button>
+    </form>
+    <section>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
